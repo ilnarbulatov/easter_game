@@ -42,7 +42,7 @@
 ##  Структура проекта
 
 ```text
-EasterSovetsky/
+easter_game
 ├── assets/             # Графические спрайты и медиафайлы
 ├── scripts/            # Клиентская модульная логика игры
 │   ├── api.js          # Взаимодействие с API Cloudflare Worker
@@ -61,8 +61,8 @@ EasterSovetsky/
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com
-   cd Easter_Game
+   git clone https://github.com/ilnarbulatov/easter_game
+   cd easter_game
    ```
 2. Запустите локальный веб-сервер (например, через **Live Server** в VS Code или встроенный модуль Python, чтобы корректно работали ES-модули и CORS-политики):
    ```bash
